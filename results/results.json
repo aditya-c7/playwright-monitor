@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-11-25T13:19:11.582Z",
+  "runAt": "2026-11-26T12:59:20.093Z",
   "strictMode": false,
   "thresholds": {
     "lcp": 2500,
@@ -12,27 +12,27 @@
     "failedPages": 0,
     "totalViolations": 6,
     "criticalOrSerious": 2,
-    "avgLcp": 940,
-    "avgCls": 0.002,
+    "avgLcp": 859,
+    "avgCls": 0.019,
     "avgFid": 0
   },
   "pages": [
     {
       "name": "Aditya Home",
       "url": "https://adityahq.me",
-      "scannedAt": "2026-11-25T13:18:37.288Z",
+      "scannedAt": "2026-11-26T12:58:46.333Z",
       "screenshots": {
         "mobile": "screenshots/adityahq-me_mobile.png",
         "tablet": "screenshots/adityahq-me_tablet.png",
         "desktop": "screenshots/adityahq-me_desktop.png"
       },
       "vitals": {
-        "lcp": 1248,
-        "cls": 0,
+        "lcp": 1080,
+        "cls": 0.05,
         "fid": null,
-        "ttfb": 1090.0999999999985,
-        "loadTime": 1259.0999999999985,
-        "domContentLoaded": 1208
+        "ttfb": 930.0999999999985,
+        "loadTime": 1052.699999999997,
+        "domContentLoaded": 1048.5999999999985
       },
       "violations": [
         {
@@ -81,19 +81,19 @@
     {
       "name": "GitHub",
       "url": "https://github.com",
-      "scannedAt": "2026-11-25T13:18:48.297Z",
+      "scannedAt": "2026-11-26T12:58:57.095Z",
       "screenshots": {
         "mobile": "screenshots/github-com_mobile.png",
         "tablet": "screenshots/github-com_tablet.png",
         "desktop": "screenshots/github-com_desktop.png"
       },
       "vitals": {
-        "lcp": 1356,
+        "lcp": 1316,
         "cls": 0.006184895833333334,
         "fid": null,
-        "ttfb": 15.900000000001455,
-        "loadTime": 512,
-        "domContentLoaded": 486.90000000000146
+        "ttfb": 12.80000000000291,
+        "loadTime": 513.4000000000015,
+        "domContentLoaded": 471
       },
       "violations": [
         {
@@ -143,19 +143,19 @@
     {
       "name": "Google",
       "url": "https://google.com",
-      "scannedAt": "2026-11-25T13:19:02.967Z",
+      "scannedAt": "2026-11-26T12:59:11.552Z",
       "screenshots": {
         "mobile": "screenshots/google-com_mobile.png",
         "tablet": "screenshots/google-com_tablet.png",
         "desktop": "screenshots/google-com_desktop.png"
       },
       "vitals": {
-        "lcp": 216,
+        "lcp": 180,
         "cls": 0,
         "fid": null,
-        "ttfb": 114,
-        "loadTime": 343.8000000000029,
-        "domContentLoaded": 343.40000000000873
+        "ttfb": 107.79999999998836,
+        "loadTime": 307.29999999998836,
+        "domContentLoaded": 306.79999999998836
       },
       "violations": [
         {
@@ -231,12 +231,12 @@
           "nodes": [
             {
               "target": "picture",
-              "html": "<picture><img class=\"ESTs9d\" alt=\"Thanksgiving Prep 2026 \" height=\"200\" src=\"/logos/doodles/2026/friendsgiving-2026-us-6753651837111022-law.gif\" title=\"Thanksgiving Prep 2026 \" width=\"500\" id=\"hplogo\"",
+              "html": "<picture><img class=\"ESTs9d\" alt=\"Thanksgiving 2026\" height=\"200\" src=\"/logos/doodles/2026/thanksgiving-2026-us-6753651837111386-law.gif\" title=\"Thanksgiving 2026\" width=\"500\" id=\"hplogo\" data-csiid=\"",
               "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
             },
             {
               "target": "div[jsname=\"TikT2b\"]",
-              "html": "<div jsname=\"TikT2b\" jsslot=\"\">",
+              "html": "<div jsname=\"TikT2b\" jsslot=\"\"><div><promo-middle-slot><div class=\"hob1Ic\" data-ved=\"2ahUKEwjigaeU2KWYAxW2F1kFHcTcCygQnIcBegQIAhAA\"><span>🍂 Happy Thanksgiving 🍽️</span></div></promo-middle-slot></di",
               "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
             }
           ]
