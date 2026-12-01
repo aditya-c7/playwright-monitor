@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-11-30T14:10:49.068Z",
+  "runAt": "2026-12-01T21:46:40.765Z",
   "strictMode": false,
   "thresholds": {
     "lcp": 2500,
@@ -10,9 +10,9 @@
   "summary": {
     "totalPages": 3,
     "failedPages": 0,
-    "totalViolations": 5,
+    "totalViolations": 6,
     "criticalOrSerious": 2,
-    "avgLcp": 1003,
+    "avgLcp": 1017,
     "avgCls": 0.002,
     "avgFid": 0
   },
@@ -20,19 +20,19 @@
     {
       "name": "Aditya Home",
       "url": "https://adityahq.me",
-      "scannedAt": "2026-11-30T14:10:10.940Z",
+      "scannedAt": "2026-12-01T21:46:00.319Z",
       "screenshots": {
         "mobile": "screenshots/adityahq-me_mobile.png",
         "tablet": "screenshots/adityahq-me_tablet.png",
         "desktop": "screenshots/adityahq-me_desktop.png"
       },
       "vitals": {
-        "lcp": 1132,
+        "lcp": 1192,
         "cls": 0,
         "fid": null,
-        "ttfb": 968.7000000000007,
-        "loadTime": 1166.800000000003,
-        "domContentLoaded": 1048.5
+        "ttfb": 761.8000000000029,
+        "loadTime": 1796.199999999997,
+        "domContentLoaded": 954.5
       },
       "violations": [
         {
@@ -81,19 +81,19 @@
     {
       "name": "GitHub",
       "url": "https://github.com",
-      "scannedAt": "2026-11-30T14:10:22.858Z",
+      "scannedAt": "2026-12-01T21:46:13.410Z",
       "screenshots": {
         "mobile": "screenshots/github-com_mobile.png",
         "tablet": "screenshots/github-com_tablet.png",
         "desktop": "screenshots/github-com_desktop.png"
       },
       "vitals": {
-        "lcp": 1612,
+        "lcp": 1636,
         "cls": 0.006184895833333334,
         "fid": null,
-        "ttfb": 14.60000000000582,
-        "loadTime": 694.4000000000015,
-        "domContentLoaded": 685.2000000000044
+        "ttfb": 19.19999999999709,
+        "loadTime": 663,
+        "domContentLoaded": 659.4000000000015
       },
       "violations": [
         {
@@ -143,19 +143,19 @@
     {
       "name": "Google",
       "url": "https://google.com",
-      "scannedAt": "2026-11-30T14:10:39.996Z",
+      "scannedAt": "2026-12-01T21:46:31.674Z",
       "screenshots": {
         "mobile": "screenshots/google-com_mobile.png",
         "tablet": "screenshots/google-com_tablet.png",
         "desktop": "screenshots/google-com_desktop.png"
       },
       "vitals": {
-        "lcp": 264,
+        "lcp": 224,
         "cls": 0,
         "fid": null,
-        "ttfb": 120.69999999999709,
-        "loadTime": 418.59999999999854,
-        "domContentLoaded": 418.1999999999971
+        "ttfb": 117.70000000001164,
+        "loadTime": 395.3000000000029,
+        "domContentLoaded": 394.8000000000029
       },
       "violations": [
         {
@@ -214,9 +214,30 @@
               "failureSummary": "Fix all of the following:\n  Page must have a level-one heading"
             }
           ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "title": "All page content should be contained by landmarks",
+          "description": "Ensure all page content is contained by landmarks",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/region?application=playwright",
+          "tags": [
+            "cat.keyboard",
+            "best-practice",
+            "RGAAv4",
+            "RGAA-9.2.1"
+          ],
+          "nodeCount": 1,
+          "nodes": [
+            {
+              "target": "picture",
+              "html": "<picture><img class=\"ESTs9d\" alt=\"Seasonal Holidays 2026\" height=\"200\" src=\"/logos/doodles/2026/seasonal-holidays-2026-6753651837111024.2-law.gif\" title=\"Seasonal Holidays 2026\" width=\"500\" id=\"hplogo",
+              "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
         }
       ],
-      "passes": 32,
+      "passes": 33,
       "error": null
     }
   ]
