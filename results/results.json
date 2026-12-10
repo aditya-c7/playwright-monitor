@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-09T17:09:56.116Z",
+  "runAt": "2026-12-10T18:43:06.028Z",
   "strictMode": false,
   "thresholds": {
     "lcp": 2500,
@@ -12,27 +12,27 @@
     "failedPages": 0,
     "totalViolations": 6,
     "criticalOrSerious": 2,
-    "avgLcp": 696,
-    "avgCls": 0.003,
+    "avgLcp": 520,
+    "avgCls": 0.018,
     "avgFid": 0
   },
   "pages": [
     {
       "name": "Aditya Home",
       "url": "https://adityahq.me",
-      "scannedAt": "2026-12-09T17:09:16.705Z",
+      "scannedAt": "2026-12-10T18:42:27.607Z",
       "screenshots": {
         "mobile": "screenshots/adityahq-me_mobile.png",
         "tablet": "screenshots/adityahq-me_tablet.png",
         "desktop": "screenshots/adityahq-me_desktop.png"
       },
       "vitals": {
-        "lcp": 1284,
-        "cls": 0.0030707714822557236,
+        "lcp": 920,
+        "cls": 0.05,
         "fid": null,
-        "ttfb": 790.5,
-        "loadTime": 1338.1000000000058,
-        "domContentLoaded": 968
+        "ttfb": 704.5,
+        "loadTime": 897,
+        "domContentLoaded": 896.7999999999993
       },
       "violations": [
         {
@@ -81,19 +81,19 @@
     {
       "name": "GitHub",
       "url": "https://github.com",
-      "scannedAt": "2026-12-09T17:09:29.053Z",
+      "scannedAt": "2026-12-10T18:42:39.331Z",
       "screenshots": {
         "mobile": "screenshots/github-com_mobile.png",
         "tablet": "screenshots/github-com_tablet.png",
         "desktop": "screenshots/github-com_desktop.png"
       },
       "vitals": {
-        "lcp": 532,
+        "lcp": 400,
         "cls": 0.00478515625,
         "fid": null,
-        "ttfb": 70.89999999999418,
-        "loadTime": 699,
-        "domContentLoaded": 696
+        "ttfb": 31.5,
+        "loadTime": 784.1000000000058,
+        "domContentLoaded": 766.4000000000015
       },
       "violations": [
         {
@@ -143,19 +143,19 @@
     {
       "name": "Google",
       "url": "https://google.com",
-      "scannedAt": "2026-12-09T17:09:46.617Z",
+      "scannedAt": "2026-12-10T18:42:56.808Z",
       "screenshots": {
         "mobile": "screenshots/google-com_mobile.png",
         "tablet": "screenshots/google-com_tablet.png",
         "desktop": "screenshots/google-com_desktop.png"
       },
       "vitals": {
-        "lcp": 272,
+        "lcp": 240,
         "cls": 0,
         "fid": null,
-        "ttfb": 157.39999999999418,
-        "loadTime": 568.5999999999913,
-        "domContentLoaded": 412
+        "ttfb": 136.5,
+        "loadTime": 577.1999999999971,
+        "domContentLoaded": 397.40000000000146
       },
       "violations": [
         {
@@ -227,16 +227,11 @@
             "RGAAv4",
             "RGAA-9.2.1"
           ],
-          "nodeCount": 2,
+          "nodeCount": 1,
           "nodes": [
             {
               "target": "picture",
               "html": "<picture><img class=\"ESTs9d\" alt=\"Seasonal Holidays 2026\" height=\"200\" src=\"/logos/doodles/2026/seasonal-holidays-2026-b-6753651837111391.2-law.gif\" title=\"Seasonal Holidays 2026\" width=\"500\" id=\"hplo",
-              "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
-            },
-            {
-              "target": "div[jsname=\"TikT2b\"]",
-              "html": "<div jsname=\"TikT2b\" jsslot=\"\">",
               "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
             }
           ]
