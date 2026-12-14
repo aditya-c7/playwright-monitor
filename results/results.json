@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-13T18:11:31.170Z",
+  "runAt": "2026-12-14T19:51:55.063Z",
   "strictMode": false,
   "thresholds": {
     "lcp": 2500,
@@ -12,27 +12,27 @@
     "failedPages": 0,
     "totalViolations": 5,
     "criticalOrSerious": 2,
-    "avgLcp": 428,
-    "avgCls": 0.002,
+    "avgLcp": 700,
+    "avgCls": 0.018,
     "avgFid": 0
   },
   "pages": [
     {
       "name": "Aditya Home",
       "url": "https://adityahq.me",
-      "scannedAt": "2026-12-13T18:10:54.954Z",
+      "scannedAt": "2026-12-14T19:51:14.996Z",
       "screenshots": {
         "mobile": "screenshots/adityahq-me_mobile.png",
         "tablet": "screenshots/adityahq-me_tablet.png",
         "desktop": "screenshots/adityahq-me_desktop.png"
       },
       "vitals": {
-        "lcp": 724,
-        "cls": 0,
+        "lcp": 1156,
+        "cls": 0.05,
         "fid": null,
-        "ttfb": 552.1000000000022,
-        "loadTime": 761.6000000000022,
-        "domContentLoaded": 617.5
+        "ttfb": 712.5,
+        "loadTime": 1208.5999999999985,
+        "domContentLoaded": 1035
       },
       "violations": [
         {
@@ -81,19 +81,19 @@
     {
       "name": "GitHub",
       "url": "https://github.com",
-      "scannedAt": "2026-12-13T18:11:06.233Z",
+      "scannedAt": "2026-12-14T19:51:27.075Z",
       "screenshots": {
         "mobile": "screenshots/github-com_mobile.png",
         "tablet": "screenshots/github-com_tablet.png",
         "desktop": "screenshots/github-com_desktop.png"
       },
       "vitals": {
-        "lcp": 308,
+        "lcp": 696,
         "cls": 0.00478515625,
         "fid": null,
-        "ttfb": 15.599999999998545,
-        "loadTime": 739.0999999999985,
-        "domContentLoaded": 723.4000000000015
+        "ttfb": 55.5,
+        "loadTime": 695.6999999999971,
+        "domContentLoaded": 663.0999999999985
       },
       "violations": [
         {
@@ -143,19 +143,19 @@
     {
       "name": "Google",
       "url": "https://google.com",
-      "scannedAt": "2026-12-13T18:11:22.362Z",
+      "scannedAt": "2026-12-14T19:51:45.837Z",
       "screenshots": {
         "mobile": "screenshots/google-com_mobile.png",
         "tablet": "screenshots/google-com_tablet.png",
         "desktop": "screenshots/google-com_desktop.png"
       },
       "vitals": {
-        "lcp": 252,
+        "lcp": 248,
         "cls": 0,
         "fid": null,
-        "ttfb": 166.39999999999418,
-        "loadTime": 397,
-        "domContentLoaded": 396.59999999999854
+        "ttfb": 149.8000000000029,
+        "loadTime": 597.8999999999942,
+        "domContentLoaded": 399.1000000000058
       },
       "violations": [
         {
@@ -172,7 +172,7 @@
           "nodes": [
             {
               "target": "#ti6dpd",
-              "html": "<textarea jsname=\"yZiJbe\" class=\"gLFyf\" aria-controls=\"Alh6id\" aria-owns=\"Alh6id\" autofocus=\"\" maxlength=\"2048\" aria-label=\"Search\" placeholder=\"\" aria-autocomplete=\"both\" aria-expanded=\"false\" aria-h",
+              "html": "<textarea jsname=\"yZiJbe\" class=\"gLFyf\" aria-controls=\"Alh6id\" aria-owns=\"Alh6id\" autofocus=\"\" maxlength=\"30000\" aria-label=\"Search\" placeholder=\"\" aria-autocomplete=\"both\" aria-expanded=\"false\" aria-",
               "failureSummary": "Fix any of the following:\n  ARIA role combobox is not allowed for given element"
             }
           ]
