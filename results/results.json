@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-16T14:43:42.529Z",
+  "runAt": "2026-12-17T10:16:58.526Z",
   "strictMode": false,
   "thresholds": {
     "lcp": 2500,
@@ -10,9 +10,9 @@
   "summary": {
     "totalPages": 3,
     "failedPages": 0,
-    "totalViolations": 6,
+    "totalViolations": 5,
     "criticalOrSerious": 2,
-    "avgLcp": 996,
+    "avgLcp": 884,
     "avgCls": 0.002,
     "avgFid": 0
   },
@@ -20,19 +20,19 @@
     {
       "name": "Aditya Home",
       "url": "https://adityahq.me",
-      "scannedAt": "2026-12-16T14:43:07.469Z",
+      "scannedAt": "2026-12-17T10:16:24.399Z",
       "screenshots": {
         "mobile": "screenshots/adityahq-me_mobile.png",
         "tablet": "screenshots/adityahq-me_tablet.png",
         "desktop": "screenshots/adityahq-me_desktop.png"
       },
       "vitals": {
-        "lcp": 992,
+        "lcp": 1024,
         "cls": 0,
         "fid": null,
-        "ttfb": 838.2000000000044,
-        "loadTime": 1018,
-        "domContentLoaded": 923.8000000000029
+        "ttfb": 818,
+        "loadTime": 1026.4000000000233,
+        "domContentLoaded": 971.1000000000349
       },
       "violations": [
         {
@@ -81,19 +81,19 @@
     {
       "name": "GitHub",
       "url": "https://github.com",
-      "scannedAt": "2026-12-16T14:43:18.541Z",
+      "scannedAt": "2026-12-17T10:16:35.171Z",
       "screenshots": {
         "mobile": "screenshots/github-com_mobile.png",
         "tablet": "screenshots/github-com_tablet.png",
         "desktop": "screenshots/github-com_desktop.png"
       },
       "vitals": {
-        "lcp": 1540,
+        "lcp": 1392,
         "cls": 0.006184895833333334,
         "fid": null,
-        "ttfb": 140.6999999999971,
-        "loadTime": 711.3000000000029,
-        "domContentLoaded": 659.4000000000015
+        "ttfb": 62.90000000002328,
+        "loadTime": 585,
+        "domContentLoaded": 533.5999999999767
       },
       "violations": [
         {
@@ -143,19 +143,19 @@
     {
       "name": "Google",
       "url": "https://google.com",
-      "scannedAt": "2026-12-16T14:43:33.677Z",
+      "scannedAt": "2026-12-17T10:16:49.866Z",
       "screenshots": {
         "mobile": "screenshots/google-com_mobile.png",
         "tablet": "screenshots/google-com_tablet.png",
         "desktop": "screenshots/google-com_desktop.png"
       },
       "vitals": {
-        "lcp": 456,
+        "lcp": 236,
         "cls": 0,
         "fid": null,
-        "ttfb": 161.1999999999971,
-        "loadTime": 606.9000000000015,
-        "domContentLoaded": 449.1999999999971
+        "ttfb": 165.09999999997672,
+        "loadTime": 477.5,
+        "domContentLoaded": 352.79999999998836
       },
       "violations": [
         {
@@ -212,27 +212,6 @@
               "target": "html",
               "html": "<html itemscope=\"\" itemtype=\"http://schema.org/WebPage\" lang=\"en\">",
               "failureSummary": "Fix all of the following:\n  Page must have a level-one heading"
-            }
-          ]
-        },
-        {
-          "id": "region",
-          "impact": "moderate",
-          "title": "All page content should be contained by landmarks",
-          "description": "Ensure all page content is contained by landmarks",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/region?application=playwright",
-          "tags": [
-            "cat.keyboard",
-            "best-practice",
-            "RGAAv4",
-            "RGAA-9.2.1"
-          ],
-          "nodeCount": 1,
-          "nodes": [
-            {
-              "target": "div[jsname=\"TikT2b\"]",
-              "html": "<div jsname=\"TikT2b\" jsslot=\"\">",
-              "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
             }
           ]
         }
