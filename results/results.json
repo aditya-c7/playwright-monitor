@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-18T09:56:39.111Z",
+  "runAt": "2026-12-19T09:31:32.823Z",
   "strictMode": false,
   "thresholds": {
     "lcp": 2500,
@@ -10,9 +10,9 @@
   "summary": {
     "totalPages": 3,
     "failedPages": 0,
-    "totalViolations": 7,
-    "criticalOrSerious": 3,
-    "avgLcp": 829,
+    "totalViolations": 5,
+    "criticalOrSerious": 2,
+    "avgLcp": 805,
     "avgCls": 0.003,
     "avgFid": 0
   },
@@ -20,19 +20,19 @@
     {
       "name": "Aditya Home",
       "url": "https://adityahq.me",
-      "scannedAt": "2026-12-18T09:56:01.191Z",
+      "scannedAt": "2026-12-19T09:30:59.788Z",
       "screenshots": {
         "mobile": "screenshots/adityahq-me_mobile.png",
         "tablet": "screenshots/adityahq-me_tablet.png",
         "desktop": "screenshots/adityahq-me_desktop.png"
       },
       "vitals": {
-        "lcp": 672,
+        "lcp": 812,
         "cls": 0,
         "fid": null,
-        "ttfb": 497.5999999999767,
-        "loadTime": 675.5,
-        "domContentLoaded": 670.1999999999825
+        "ttfb": 617,
+        "loadTime": 1259.899999999965,
+        "domContentLoaded": 668.8999999999651
       },
       "violations": [
         {
@@ -81,19 +81,19 @@
     {
       "name": "GitHub",
       "url": "https://github.com",
-      "scannedAt": "2026-12-18T09:56:12.644Z",
+      "scannedAt": "2026-12-19T09:31:10.649Z",
       "screenshots": {
         "mobile": "screenshots/github-com_mobile.png",
         "tablet": "screenshots/github-com_tablet.png",
         "desktop": "screenshots/github-com_desktop.png"
       },
       "vitals": {
-        "lcp": 1440,
+        "lcp": 1368,
         "cls": 0.008203124999999999,
         "fid": null,
-        "ttfb": 19.20000000001164,
-        "loadTime": 642.9000000000233,
-        "domContentLoaded": 620.6000000000058
+        "ttfb": 52.20000000001164,
+        "loadTime": 532.8999999999651,
+        "domContentLoaded": 496
       },
       "violations": [
         {
@@ -143,19 +143,19 @@
     {
       "name": "Google",
       "url": "https://google.com",
-      "scannedAt": "2026-12-18T09:56:30.176Z",
+      "scannedAt": "2026-12-19T09:31:24.236Z",
       "screenshots": {
         "mobile": "screenshots/google-com_mobile.png",
         "tablet": "screenshots/google-com_tablet.png",
         "desktop": "screenshots/google-com_desktop.png"
       },
       "vitals": {
-        "lcp": 376,
+        "lcp": 236,
         "cls": 0,
         "fid": null,
-        "ttfb": 109.20000000001164,
-        "loadTime": 371.3999999999942,
-        "domContentLoaded": 368
+        "ttfb": 162.5,
+        "loadTime": 479.8999999999651,
+        "domContentLoaded": 357.20000000001164
       },
       "violations": [
         {
@@ -174,36 +174,6 @@
               "target": "#ti6dpd",
               "html": "<textarea jsname=\"yZiJbe\" class=\"gLFyf\" aria-controls=\"Alh6id\" aria-owns=\"Alh6id\" autofocus=\"\" maxlength=\"30000\" aria-label=\"Search\" placeholder=\"\" aria-autocomplete=\"both\" aria-expanded=\"false\" aria-",
               "failureSummary": "Fix any of the following:\n  ARIA role combobox is not allowed for given element"
-            }
-          ]
-        },
-        {
-          "id": "image-alt",
-          "impact": "critical",
-          "title": "Images must have alternative text",
-          "description": "Ensure <img> elements have alternative text or a role of none or presentation",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=playwright",
-          "tags": [
-            "cat.text-alternatives",
-            "wcag2a",
-            "wcag111",
-            "section508",
-            "section508.22.a",
-            "TTv5",
-            "TT7.a",
-            "TT7.b",
-            "EN-301-549",
-            "EN-9.1.1.1",
-            "ACT",
-            "RGAAv4",
-            "RGAA-1.1.1"
-          ],
-          "nodeCount": 1,
-          "nodes": [
-            {
-              "target": "#promo_image19060181",
-              "html": "<img id=\"promo_image19060181\" src=\"data:image/png;base6...\" style=\"height:32px;width:32...\" data-deferred=\"3\" data-async-img=\"1\" data-aatf=\"1\">",
-              "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
             }
           ]
         },
@@ -244,30 +214,9 @@
               "failureSummary": "Fix all of the following:\n  Page must have a level-one heading"
             }
           ]
-        },
-        {
-          "id": "region",
-          "impact": "moderate",
-          "title": "All page content should be contained by landmarks",
-          "description": "Ensure all page content is contained by landmarks",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/region?application=playwright",
-          "tags": [
-            "cat.keyboard",
-            "best-practice",
-            "RGAAv4",
-            "RGAA-9.2.1"
-          ],
-          "nodeCount": 1,
-          "nodes": [
-            {
-              "target": "div[jsname=\"TikT2b\"]",
-              "html": "<div jsname=\"TikT2b\" jsslot=\"\">",
-              "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
-            }
-          ]
         }
       ],
-      "passes": 33,
+      "passes": 32,
       "error": null
     }
   ]
