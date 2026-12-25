@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-24T10:47:55.465Z",
+  "runAt": "2026-12-25T10:56:57.932Z",
   "strictMode": false,
   "thresholds": {
     "lcp": 2500,
@@ -10,9 +10,9 @@
   "summary": {
     "totalPages": 3,
     "failedPages": 0,
-    "totalViolations": 7,
-    "criticalOrSerious": 3,
-    "avgLcp": 821,
+    "totalViolations": 6,
+    "criticalOrSerious": 2,
+    "avgLcp": 783,
     "avgCls": 0.003,
     "avgFid": 0
   },
@@ -20,19 +20,19 @@
     {
       "name": "Aditya Home",
       "url": "https://adityahq.me",
-      "scannedAt": "2026-12-24T10:47:22.167Z",
+      "scannedAt": "2026-12-25T10:56:22.886Z",
       "screenshots": {
         "mobile": "screenshots/adityahq-me_mobile.png",
         "tablet": "screenshots/adityahq-me_tablet.png",
         "desktop": "screenshots/adityahq-me_desktop.png"
       },
       "vitals": {
-        "lcp": 668,
+        "lcp": 748,
         "cls": 0,
         "fid": null,
-        "ttfb": 489.90000000000873,
-        "loadTime": 697.1000000000058,
-        "domContentLoaded": 622.5
+        "ttfb": 592.5999999999985,
+        "loadTime": 773.1999999999971,
+        "domContentLoaded": 660.0999999999985
       },
       "violations": [
         {
@@ -81,19 +81,19 @@
     {
       "name": "GitHub",
       "url": "https://github.com",
-      "scannedAt": "2026-12-24T10:47:32.550Z",
+      "scannedAt": "2026-12-25T10:56:33.815Z",
       "screenshots": {
         "mobile": "screenshots/github-com_mobile.png",
         "tablet": "screenshots/github-com_tablet.png",
         "desktop": "screenshots/github-com_desktop.png"
       },
       "vitals": {
-        "lcp": 1576,
+        "lcp": 1356,
         "cls": 0.008203124999999999,
         "fid": null,
-        "ttfb": 59.69999999999709,
-        "loadTime": 700,
-        "domContentLoaded": 664
+        "ttfb": 12.60000000000582,
+        "loadTime": 542.9000000000015,
+        "domContentLoaded": 532.2000000000044
       },
       "violations": [
         {
@@ -143,19 +143,19 @@
     {
       "name": "Google",
       "url": "https://google.com",
-      "scannedAt": "2026-12-24T10:47:46.855Z",
+      "scannedAt": "2026-12-25T10:56:49.119Z",
       "screenshots": {
         "mobile": "screenshots/google-com_mobile.png",
         "tablet": "screenshots/google-com_tablet.png",
         "desktop": "screenshots/google-com_desktop.png"
       },
       "vitals": {
-        "lcp": 220,
+        "lcp": 244,
         "cls": 0,
         "fid": null,
-        "ttfb": 154.79999999998836,
-        "loadTime": 366.6000000000058,
-        "domContentLoaded": 366.19999999998254
+        "ttfb": 162.6999999999971,
+        "loadTime": 409.3000000000029,
+        "domContentLoaded": 408.6999999999971
       },
       "violations": [
         {
@@ -174,33 +174,6 @@
               "target": "#ti6dpd",
               "html": "<textarea jsname=\"yZiJbe\" class=\"gLFyf\" aria-controls=\"Alh6id\" aria-owns=\"Alh6id\" autofocus=\"\" maxlength=\"30000\" aria-label=\"Search\" placeholder=\"\" aria-autocomplete=\"both\" aria-expanded=\"false\" aria-",
               "failureSummary": "Fix any of the following:\n  ARIA role combobox is not allowed for given element"
-            }
-          ]
-        },
-        {
-          "id": "color-contrast",
-          "impact": "serious",
-          "title": "Elements must meet minimum color contrast ratio thresholds",
-          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright",
-          "tags": [
-            "cat.color",
-            "wcag2aa",
-            "wcag143",
-            "TTv5",
-            "TT13.c",
-            "EN-301-549",
-            "EN-9.1.4.3",
-            "ACT",
-            "RGAAv4",
-            "RGAA-3.2.1"
-          ],
-          "nodeCount": 1,
-          "nodes": [
-            {
-              "target": ".Br0MEf",
-              "html": "<span class=\"Br0MEf\">Santa's on his way! </span>",
-              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #ff0000, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
             }
           ]
         },
@@ -254,16 +227,11 @@
             "RGAAv4",
             "RGAA-9.2.1"
           ],
-          "nodeCount": 2,
+          "nodeCount": 1,
           "nodes": [
             {
               "target": "picture",
-              "html": "<picture><img class=\"ESTs9d\" alt=\"Merry Christmas 2026\" height=\"400\" src=\"/logos/doodles/2026/christmas-2026-dec-23-24th-6753651837111388-l2x.png\" title=\"Merry Christmas 2026\" width=\"1000\" id=\"hplogo\"",
-              "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
-            },
-            {
-              "target": "div[jsname=\"TikT2b\"]",
-              "html": "<div jsname=\"TikT2b\" jsslot=\"\">",
+              "html": "<picture><img class=\"ESTs9d\" alt=\"Merry Christmas 2026\" height=\"200\" src=\"/logos/doodles/2026/christmas-2026-dec-25-6753651837111397-law.gif\" title=\"Merry Christmas 2026\" width=\"500\" id=\"hplogo\" data-",
               "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
             }
           ]
