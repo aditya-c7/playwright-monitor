@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-25T10:56:57.932Z",
+  "runAt": "2026-12-26T10:28:41.952Z",
   "strictMode": false,
   "thresholds": {
     "lcp": 2500,
@@ -12,7 +12,7 @@
     "failedPages": 0,
     "totalViolations": 6,
     "criticalOrSerious": 2,
-    "avgLcp": 783,
+    "avgLcp": 835,
     "avgCls": 0.003,
     "avgFid": 0
   },
@@ -20,19 +20,19 @@
     {
       "name": "Aditya Home",
       "url": "https://adityahq.me",
-      "scannedAt": "2026-12-25T10:56:22.886Z",
+      "scannedAt": "2026-12-26T10:28:07.406Z",
       "screenshots": {
         "mobile": "screenshots/adityahq-me_mobile.png",
         "tablet": "screenshots/adityahq-me_tablet.png",
         "desktop": "screenshots/adityahq-me_desktop.png"
       },
       "vitals": {
-        "lcp": 748,
+        "lcp": 808,
         "cls": 0,
         "fid": null,
-        "ttfb": 592.5999999999985,
-        "loadTime": 773.1999999999971,
-        "domContentLoaded": 660.0999999999985
+        "ttfb": 663.9000000000015,
+        "loadTime": 807.8000000000029,
+        "domContentLoaded": 804.5999999999985
       },
       "violations": [
         {
@@ -81,19 +81,19 @@
     {
       "name": "GitHub",
       "url": "https://github.com",
-      "scannedAt": "2026-12-25T10:56:33.815Z",
+      "scannedAt": "2026-12-26T10:28:18.299Z",
       "screenshots": {
         "mobile": "screenshots/github-com_mobile.png",
         "tablet": "screenshots/github-com_tablet.png",
         "desktop": "screenshots/github-com_desktop.png"
       },
       "vitals": {
-        "lcp": 1356,
+        "lcp": 1460,
         "cls": 0.008203124999999999,
         "fid": null,
-        "ttfb": 12.60000000000582,
-        "loadTime": 542.9000000000015,
-        "domContentLoaded": 532.2000000000044
+        "ttfb": 17.30000000000291,
+        "loadTime": 591.8000000000029,
+        "domContentLoaded": 534.6999999999971
       },
       "violations": [
         {
@@ -143,19 +143,19 @@
     {
       "name": "Google",
       "url": "https://google.com",
-      "scannedAt": "2026-12-25T10:56:49.119Z",
+      "scannedAt": "2026-12-26T10:28:33.107Z",
       "screenshots": {
         "mobile": "screenshots/google-com_mobile.png",
         "tablet": "screenshots/google-com_tablet.png",
         "desktop": "screenshots/google-com_desktop.png"
       },
       "vitals": {
-        "lcp": 244,
+        "lcp": 236,
         "cls": 0,
         "fid": null,
-        "ttfb": 162.6999999999971,
-        "loadTime": 409.3000000000029,
-        "domContentLoaded": 408.6999999999971
+        "ttfb": 152.8000000000029,
+        "loadTime": 508.3000000000029,
+        "domContentLoaded": 367.3999999999942
       },
       "violations": [
         {
