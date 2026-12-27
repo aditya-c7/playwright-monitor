@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-26T10:28:41.952Z",
+  "runAt": "2026-12-27T10:37:15.868Z",
   "strictMode": false,
   "thresholds": {
     "lcp": 2500,
@@ -10,9 +10,9 @@
   "summary": {
     "totalPages": 3,
     "failedPages": 0,
-    "totalViolations": 6,
+    "totalViolations": 5,
     "criticalOrSerious": 2,
-    "avgLcp": 835,
+    "avgLcp": 803,
     "avgCls": 0.003,
     "avgFid": 0
   },
@@ -20,19 +20,19 @@
     {
       "name": "Aditya Home",
       "url": "https://adityahq.me",
-      "scannedAt": "2026-12-26T10:28:07.406Z",
+      "scannedAt": "2026-12-27T10:36:40.899Z",
       "screenshots": {
         "mobile": "screenshots/adityahq-me_mobile.png",
         "tablet": "screenshots/adityahq-me_tablet.png",
         "desktop": "screenshots/adityahq-me_desktop.png"
       },
       "vitals": {
-        "lcp": 808,
+        "lcp": 668,
         "cls": 0,
         "fid": null,
-        "ttfb": 663.9000000000015,
-        "loadTime": 807.8000000000029,
-        "domContentLoaded": 804.5999999999985
+        "ttfb": 487.90000000000146,
+        "loadTime": 683.5999999999985,
+        "domContentLoaded": 621.8000000000029
       },
       "violations": [
         {
@@ -81,19 +81,19 @@
     {
       "name": "GitHub",
       "url": "https://github.com",
-      "scannedAt": "2026-12-26T10:28:18.299Z",
+      "scannedAt": "2026-12-27T10:36:51.633Z",
       "screenshots": {
         "mobile": "screenshots/github-com_mobile.png",
         "tablet": "screenshots/github-com_tablet.png",
         "desktop": "screenshots/github-com_desktop.png"
       },
       "vitals": {
-        "lcp": 1460,
+        "lcp": 1496,
         "cls": 0.008203124999999999,
         "fid": null,
-        "ttfb": 17.30000000000291,
-        "loadTime": 591.8000000000029,
-        "domContentLoaded": 534.6999999999971
+        "ttfb": 12.5,
+        "loadTime": 589.8999999999942,
+        "domContentLoaded": 552
       },
       "violations": [
         {
@@ -143,19 +143,19 @@
     {
       "name": "Google",
       "url": "https://google.com",
-      "scannedAt": "2026-12-26T10:28:33.107Z",
+      "scannedAt": "2026-12-27T10:37:07.001Z",
       "screenshots": {
         "mobile": "screenshots/google-com_mobile.png",
         "tablet": "screenshots/google-com_tablet.png",
         "desktop": "screenshots/google-com_desktop.png"
       },
       "vitals": {
-        "lcp": 236,
+        "lcp": 244,
         "cls": 0,
         "fid": null,
-        "ttfb": 152.8000000000029,
-        "loadTime": 508.3000000000029,
-        "domContentLoaded": 367.3999999999942
+        "ttfb": 165.1999999999971,
+        "loadTime": 516.7999999999956,
+        "domContentLoaded": 371.90000000000146
       },
       "violations": [
         {
@@ -214,30 +214,9 @@
               "failureSummary": "Fix all of the following:\n  Page must have a level-one heading"
             }
           ]
-        },
-        {
-          "id": "region",
-          "impact": "moderate",
-          "title": "All page content should be contained by landmarks",
-          "description": "Ensure all page content is contained by landmarks",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/region?application=playwright",
-          "tags": [
-            "cat.keyboard",
-            "best-practice",
-            "RGAAv4",
-            "RGAA-9.2.1"
-          ],
-          "nodeCount": 1,
-          "nodes": [
-            {
-              "target": "picture",
-              "html": "<picture><img class=\"ESTs9d\" alt=\"Merry Christmas 2026\" height=\"200\" src=\"/logos/doodles/2026/christmas-2026-dec-25-6753651837111397-law.gif\" title=\"Merry Christmas 2026\" width=\"500\" id=\"hplogo\" data-",
-              "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
-            }
-          ]
         }
       ],
-      "passes": 33,
+      "passes": 32,
       "error": null
     }
   ]
