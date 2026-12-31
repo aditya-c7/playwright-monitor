@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-30T11:04:03.374Z",
+  "runAt": "2026-12-31T11:25:07.900Z",
   "strictMode": false,
   "thresholds": {
     "lcp": 2500,
@@ -10,9 +10,9 @@
   "summary": {
     "totalPages": 3,
     "failedPages": 0,
-    "totalViolations": 5,
+    "totalViolations": 6,
     "criticalOrSerious": 2,
-    "avgLcp": 928,
+    "avgLcp": 872,
     "avgCls": 0.003,
     "avgFid": 0
   },
@@ -20,19 +20,19 @@
     {
       "name": "Aditya Home",
       "url": "https://adityahq.me",
-      "scannedAt": "2026-12-30T11:03:24.317Z",
+      "scannedAt": "2026-12-31T11:24:32.624Z",
       "screenshots": {
         "mobile": "screenshots/adityahq-me_mobile.png",
         "tablet": "screenshots/adityahq-me_tablet.png",
         "desktop": "screenshots/adityahq-me_desktop.png"
       },
       "vitals": {
-        "lcp": 836,
+        "lcp": 764,
         "cls": 0,
         "fid": null,
-        "ttfb": 562.7999999999884,
-        "loadTime": 786.3999999999942,
-        "domContentLoaded": 733.2999999999884
+        "ttfb": 558.2999999999956,
+        "loadTime": 783.7999999999956,
+        "domContentLoaded": 639.7999999999956
       },
       "violations": [
         {
@@ -81,19 +81,19 @@
     {
       "name": "GitHub",
       "url": "https://github.com",
-      "scannedAt": "2026-12-30T11:03:35.928Z",
+      "scannedAt": "2026-12-31T11:24:43.682Z",
       "screenshots": {
         "mobile": "screenshots/github-com_mobile.png",
         "tablet": "screenshots/github-com_tablet.png",
         "desktop": "screenshots/github-com_desktop.png"
       },
       "vitals": {
-        "lcp": 1708,
+        "lcp": 1632,
         "cls": 0.008203124999999999,
         "fid": null,
-        "ttfb": 74,
-        "loadTime": 1101.5999999999913,
-        "domContentLoaded": 693
+        "ttfb": 205.1999999999971,
+        "loadTime": 735.2999999999956,
+        "domContentLoaded": 732.5999999999985
       },
       "violations": [
         {
@@ -143,19 +143,19 @@
     {
       "name": "Google",
       "url": "https://google.com",
-      "scannedAt": "2026-12-30T11:03:53.835Z",
+      "scannedAt": "2026-12-31T11:24:59.025Z",
       "screenshots": {
         "mobile": "screenshots/google-com_mobile.png",
         "tablet": "screenshots/google-com_tablet.png",
         "desktop": "screenshots/google-com_desktop.png"
       },
       "vitals": {
-        "lcp": 240,
+        "lcp": 220,
         "cls": 0,
         "fid": null,
-        "ttfb": 145.1999999999971,
-        "loadTime": 412.1000000000058,
-        "domContentLoaded": 411.6999999999971
+        "ttfb": 136.59999999999854,
+        "loadTime": 486.1999999999971,
+        "domContentLoaded": 485.59999999999854
       },
       "violations": [
         {
@@ -214,9 +214,35 @@
               "failureSummary": "Fix all of the following:\n  Page must have a level-one heading"
             }
           ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "title": "All page content should be contained by landmarks",
+          "description": "Ensure all page content is contained by landmarks",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/region?application=playwright",
+          "tags": [
+            "cat.keyboard",
+            "best-practice",
+            "RGAAv4",
+            "RGAA-9.2.1"
+          ],
+          "nodeCount": 2,
+          "nodes": [
+            {
+              "target": "picture",
+              "html": "<picture><img class=\"ESTs9d\" alt=\"New Year's Eve 2026\" height=\"200\" src=\"/logos/doodles/2026/new-years-eve-2026-6753651837111026.2-law.gif\" title=\"New Year's Eve 2026\" width=\"500\" id=\"hplogo\" data-csi",
+              "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": "div[jsname=\"TikT2b\"]",
+              "html": "<div jsname=\"TikT2b\" jsslot=\"\">",
+              "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
         }
       ],
-      "passes": 32,
+      "passes": 33,
       "error": null
     }
   ]
