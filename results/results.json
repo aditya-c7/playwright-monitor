@@ -1,5 +1,5 @@
 {
-  "runAt": "2027-01-01T11:38:06.989Z",
+  "runAt": "2027-01-02T10:41:56.681Z",
   "strictMode": false,
   "thresholds": {
     "lcp": 2500,
@@ -10,29 +10,29 @@
   "summary": {
     "totalPages": 3,
     "failedPages": 0,
-    "totalViolations": 6,
+    "totalViolations": 5,
     "criticalOrSerious": 2,
-    "avgLcp": 984,
-    "avgCls": 0.019,
+    "avgLcp": 791,
+    "avgCls": 0.003,
     "avgFid": 0
   },
   "pages": [
     {
       "name": "Aditya Home",
       "url": "https://adityahq.me",
-      "scannedAt": "2027-01-01T11:37:28.401Z",
+      "scannedAt": "2027-01-02T10:41:23.171Z",
       "screenshots": {
         "mobile": "screenshots/adityahq-me_mobile.png",
         "tablet": "screenshots/adityahq-me_tablet.png",
         "desktop": "screenshots/adityahq-me_desktop.png"
       },
       "vitals": {
-        "lcp": 928,
-        "cls": 0.05,
+        "lcp": 748,
+        "cls": 0,
         "fid": null,
-        "ttfb": 755.6000000000058,
-        "loadTime": 932.2999999999884,
-        "domContentLoaded": 929
+        "ttfb": 609.5999999999985,
+        "loadTime": 778.0999999999985,
+        "domContentLoaded": 678.7000000000007
       },
       "violations": [
         {
@@ -81,19 +81,19 @@
     {
       "name": "GitHub",
       "url": "https://github.com",
-      "scannedAt": "2027-01-01T11:37:40.103Z",
+      "scannedAt": "2027-01-02T10:41:33.762Z",
       "screenshots": {
         "mobile": "screenshots/github-com_mobile.png",
         "tablet": "screenshots/github-com_tablet.png",
         "desktop": "screenshots/github-com_desktop.png"
       },
       "vitals": {
-        "lcp": 1688,
+        "lcp": 1420,
         "cls": 0.008203124999999999,
         "fid": null,
-        "ttfb": 13.10000000000582,
-        "loadTime": 674.5,
-        "domContentLoaded": 654.6000000000058
+        "ttfb": 31,
+        "loadTime": 819.8000000000029,
+        "domContentLoaded": 466.6000000000058
       },
       "violations": [
         {
@@ -143,19 +143,19 @@
     {
       "name": "Google",
       "url": "https://google.com",
-      "scannedAt": "2027-01-01T11:37:57.582Z",
+      "scannedAt": "2027-01-02T10:41:48.084Z",
       "screenshots": {
         "mobile": "screenshots/google-com_mobile.png",
         "tablet": "screenshots/google-com_tablet.png",
         "desktop": "screenshots/google-com_desktop.png"
       },
       "vitals": {
-        "lcp": 336,
+        "lcp": 204,
         "cls": 0,
         "fid": null,
-        "ttfb": 209.29999999998836,
-        "loadTime": 674.7999999999884,
-        "domContentLoaded": 496.19999999998254
+        "ttfb": 132.90000000000146,
+        "loadTime": 457.3000000000029,
+        "domContentLoaded": 315.59999999999854
       },
       "violations": [
         {
@@ -214,35 +214,9 @@
               "failureSummary": "Fix all of the following:\n  Page must have a level-one heading"
             }
           ]
-        },
-        {
-          "id": "region",
-          "impact": "moderate",
-          "title": "All page content should be contained by landmarks",
-          "description": "Ensure all page content is contained by landmarks",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/region?application=playwright",
-          "tags": [
-            "cat.keyboard",
-            "best-practice",
-            "RGAAv4",
-            "RGAA-9.2.1"
-          ],
-          "nodeCount": 2,
-          "nodes": [
-            {
-              "target": "picture",
-              "html": "<picture><img class=\"ESTs9d\" alt=\"New Year's Day 2027\" height=\"200\" src=\"/logos/doodles/2027/new-years-day-2027-western-a-6753651837111390.2-law.gif\" title=\"New Year's Day 2027\" width=\"500\" id=\"hplogo",
-              "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
-            },
-            {
-              "target": "div[jsname=\"TikT2b\"]",
-              "html": "<div jsname=\"TikT2b\" jsslot=\"\">",
-              "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
-            }
-          ]
         }
       ],
-      "passes": 33,
+      "passes": 32,
       "error": null
     }
   ]
